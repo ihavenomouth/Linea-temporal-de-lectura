@@ -14,8 +14,8 @@ Pequeño teatro,"Matute, Ana María",1954
 ## Resultado e interfaz
 
 Ejemplo de interfaz.  
-![Ejemplo de líneas temporales](./captura.png])
+![Ejemplo de líneas temporales](./img_repositorio/captura.png)
 
 Detalle con varias obras literarias en el mismo año.  
-![Ejemplo de líneas temporales](./detalle.png])
+![Ejemplo de líneas temporales](./img_repositorio/detalle.png)
 
