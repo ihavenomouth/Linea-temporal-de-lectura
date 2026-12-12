@@ -1,0 +1,1745 @@
+title
+  La asamblea de las mujeres
+author  Aristophanes
+date pub  -392
+,title
+  Animal Farm / 1984
+author  Orwell, George
+date pub  unknown
+,title
+  Benezén, el pescador
+author  Sierra i Fabra, Jordi
+date pub  unknown
+,title
+  El Jugador / Noches Blancas
+author  Dostoevsky, Fyodor
+date pub  unknown
+,title
+  El Alcázar de Sevilla
+author  White, Joseph Blanco
+date pub  unknown
+,title
+  The Boys #1
+author  Ennis, Garth
+date pub  unknown
+,title
+  La invención de Morel / El gran Serafín
+author  Bioy Casares, Adolfo
+date pub  unknown
+,title
+  El Lazarillo de Torpes (Fuera de colección)
+author  Sandín, Miguel
+date pub  unknown
+,title
+  Super Lopez Nº9
+  (Superlopez #9)
+author  Jan
+date pub  unknown
+,title
+  El Asesino de la Regañá
+author  Muñoz Gijón, Julio
+date pub  unknown
+,title
+  El minuto universal de Waterloo
+author  Zweig, Stefan
+date pub  unknown
+,title
+  Los abominables dibujos de Emilio Fors (Infantil y Juvenil)
+author  Madero Vizcaíno, José
+date pub  unknown
+,title
+  CACHABOLIK BLUES ROCK (FANS SUPER LOPEZ)
+author  Fernández, Juan López
+date pub  unknown
+,title
+  CABECICUBOS, LOS
+author  Fernández, Juan López
+date pub  unknown
+,title
+  AL CENTRO DE LA TIERRA
+author  Fernández, Juan López
+date pub  unknown
+,title
+  Andanzas de un hombre en pijama
+author  Roca, Paco
+date pub  unknown
+,title
+  Cuentos para dormir en mi camita tan feliz: 20 cuentos breves para despedir el día de forma tranquila y relajada. Ilustrados a todo color, con valores ... años (Cuentos infantiles)
+author  Sanz, R.S.
+date pub  unknown
+,title
+  El tren sellado
+author  Zweig, Stefan
+date pub  unknown
+,title
+  ¡Rivales! Enemistades que cambiaron el mundo: ¡Rivales!, Libro 1 [Rivals! Book 1]
+author  McCormick, Scott
+  *
+date pub  unknown
+,title
+  Murder. Resuelve el caso
+author  Moore, Dan
+  *
+date pub  unknown
+,title
+  The Arabian Nights
+author  Anonymous
+date pub  800
+,title
+  Coplas por la muerte de su padre
+author  Manrique, Jorge
+date pub  1477
+,title
+  La Celestina
+author  de Rojas, Fernando
+date pub  1499
+,title
+  El Lazarillo de Tormes
+author  Anonymous
+date pub  1554
+,title
+  The Merchant of Venice
+author  Shakespeare, William
+date pub  1596
+,title
+  Hamlet
+author  Shakespeare, William
+date pub  1601
+,title
+  Don Quixote
+author  Cervantes Saavedra, Miguel de
+date pub  Dec 20, 1605
+,title
+  La dama boba
+author  Vega, Lope de
+date pub  1613
+,title
+  Fuenteovejuna
+author  Vega, Lope de
+date pub  1618
+,title
+  El perro del hortelano
+author  Vega, Lope de
+date pub  1618
+,title
+  La dama duende
+author  Calderón de la Barca, Pedro
+date pub  1629
+,title
+  La vida es sueño
+author  Calderón de la Barca, Pedro
+date pub  1635
+,title
+  El alcalde de Zalamea
+author  Calderón de la Barca, Pedro
+date pub  1636
+,title
+  Fables
+author  La Fontaine, Jean de
+date pub  1668
+,title
+  Perrault's Fairy Tales
+author  Perrault, Charles
+date pub  Jul 30, 1697
+,title
+  The Complete Grimm's Fairy Tales
+author  Grimm, Jacob
+date pub  Dec 20, 1812
+,title
+  Frankenstein
+author  Shelley, Mary
+date pub  Jan 01, 1818
+,title
+  A Christmas Carol
+author  Dickens, Charles
+date pub  Dec 19, 1843
+,title
+  Don Juan Tenorio
+author  Zorrilla, José
+date pub  1844
+,title
+  The Complete Stories and Poems
+author  Poe, Edgar Allan
+date pub  Nov 1849
+,title
+  The Complete Fairy Tales
+author  Andersen, Hans Christian
+date pub  1850
+,title
+  Madame Bovary
+author  Flaubert, Gustave
+date pub  1856
+,title
+  A Tale of Two Cities
+author  Dickens, Charles
+date pub  Nov 26, 1859
+,title
+  Viaje al centro de la Tierra
+author  Verne, Jules
+date pub  Nov 25, 1864
+,title
+  Alice in Wonderland
+author  Carruth, Jane
+date pub  1865
+,title
+  Rimas y leyendas
+author  Bécquer, Gustavo Adolfo
+date pub  1868
+,title
+  Twenty Thousand Leagues Under the Sea
+author  Verne, Jules
+date pub  1869
+,title
+  Through the Looking-Glass and What Alice Found There
+  (Alice's Adventures in Wonderland, #2)
+author  Carroll, Lewis
+date pub  1871
+,title
+  Alice's Adventures in Wonderland / Through the Looking Glass
+author  Carroll, Lewis
+date pub  Dec 27, 1871
+,title
+  Around the World in Eighty Days
+author  Verne, Jules
+date pub  1872
+,title
+  The Mysterious Island
+author  Verne, Jules
+date pub  1875
+,title
+  El club de los suicidas
+author  Stevenson, Robert Louis
+date pub  1878
+,title
+  Casa de muñecas
+author  Ibsen, Henrik
+date pub  1879
+,title
+  El rayo verde
+author  Verne, Jules
+date pub  1882
+,title
+  Treasure Island
+author  Stevenson, Robert Louis
+date pub  Jan 28, 1882
+,title
+  La regenta
+author  Alas, Leopoldo
+date pub  1884
+,title
+  The Canterville Ghost
+author  Wilde, Oscar
+date pub  1887
+,title
+  El signo de los cuatro
+  (Sherlock Holmes, #2)
+author  Doyle, Arthur Conan
+date pub  Feb 1890
+,title
+  The Picture of Dorian Gray
+author  Wilde, Oscar
+date pub  Jul 1890
+,title
+  Dracula
+author  Stoker, Bram
+date pub  May 26, 1897
+,title
+  Heart of Darkness
+author  Conrad, Joseph
+date pub  1899
+,title
+  Cañas y barro
+author  Blasco Ibáñez, Vicente
+date pub  1902
+,title
+  The Call of the Wild
+author  London, Jack
+date pub  Jul 18, 1903
+,title
+  El país de los ciegos
+author  Wells, H.G.
+date pub  Apr 1904
+,title
+  A.M.D.G.
+author  Pérez de Ayala, Ramón
+date pub  1910
+,title
+  Las inquietudes de Shanti Andía
+author  Baroja, Pío
+date pub  1911
+,title
+  La muerte en Venecia
+author  Mann, Thomas
+date pub  1911
+,title
+  El cartero del rey
+author  Tagore, Rabindranath
+date pub  1912
+,title
+  Niebla
+author  Unamuno, Miguel de
+date pub  1914
+,title
+  The Metamorphosis
+author  Kafka, Franz
+date pub  1915
+,title
+  Cuentos de amor de locura y de muerte
+author  Quiroga, Horacio
+date pub  1917
+,title
+  La venganza de Don Mendo
+author  Muñoz Seca, Pedro
+date pub  1918
+,title
+  La tía Tula
+author  Unamuno, Miguel de
+date pub  1921
+,title
+  La montaña mágica
+author  Mann, Thomas
+date pub  Nov 1924
+,title
+  The Trial
+author  Kafka, Franz
+date pub  1925
+,title
+  The Murder of Roger Ackroyd
+  (Hercule Poirot, #4)
+author  Christie, Agatha
+date pub  Jun 07, 1926
+,title
+  Amor se escribe sin hache
+author  Jardiel Poncela, Enrique
+date pub  1928
+,title
+  San Manuel Bueno, mártir
+author  Unamuno, Miguel de
+date pub  1930
+,title
+  Tres sombreros de copa
+author  Mihura, Miguel
+date pub  Jan 01, 1932
+,title
+  Brave New World
+author  Huxley, Aldous
+date pub  1932
+,title
+  Brave New World and Brave New World Revisited
+author  Huxley, Aldous
+date pub  1932
+,title
+  Yerma
+author  García Lorca, Federico
+date pub  1934
+,title
+  Murder on the Orient Express
+  (Hercule Poirot, #10)
+author  Christie, Agatha
+date pub  Jan 01, 1934
+,title
+  I, Claudius
+  (Claudius, #1)
+author  Graves, Robert
+date pub  Jan 01, 1934
+,title
+  A sangre y fuego: Héroes, bestias y mártires de España
+author  Chaves Nogales, Manuel
+date pub  1937
+,title
+  The Hobbit, or There and Back Again
+author  Tolkien, J.R.R.
+date pub  Sep 21, 1937
+,title
+  The Hobbit, Part One
+author  Tolkien, J.R.R.
+date pub  Sep 21, 1937
+,title
+  Death on the Nile
+  (Hercule Poirot, #18)
+author  Christie, Agatha
+date pub  Nov 01, 1937
+,title
+  And Then There Were None
+author  Christie, Agatha
+date pub  Nov 06, 1939
+,title
+  The Invention of Morel
+author  Bioy Casares, Adolfo
+date pub  1940
+,title
+  La familia de Pascual Duarte
+author  Cela, Camilo José
+date pub  1942
+,title
+  Chess Story
+author  Zweig, Stefan
+date pub  Sep 1942
+,title
+  El Principito
+author  Saint-Exupéry, Antoine de
+date pub  Apr 06, 1943
+,title
+  Artificios
+author  Borges, Jorge Luis
+date pub  1944
+,title
+  Nada
+author  Laforet, Carmen
+date pub  1944
+,title
+  Ficciones
+author  Borges, Jorge Luis
+date pub  1944
+,title
+  The Aleph and Other Stories
+author  Borges, Jorge Luis
+date pub  1945
+,title
+  Animal Farm
+author  Orwell, George
+date pub  Aug 17, 1945
+,title
+  1984
+author  Orwell, George
+date pub  Jun 08, 1949
+,title
+  El camino
+author  Delibes, Miguel
+date pub  1950
+,title
+  I, Robot
+  (Robot, #0.1)
+author  Asimov, Isaac
+date pub  Dec 02, 1950
+,title
+  La balada del café triste
+author  McCullers, Carson
+date pub  1951
+,title
+  The Catcher in the Rye
+author  Salinger, J.D.
+date pub  Jul 16, 1951
+,title
+  Alfanhuí
+author  Sánchez Ferlosio, Rafael
+date pub  Aug 01, 1951
+,title
+  La ratonera
+author  Christie, Agatha
+date pub  1952
+,title
+  The Old Man and the Sea
+author  Hemingway, Ernest
+date pub  Sep 01, 1952
+,title
+  Réquiem por un campesino español
+author  Sender, Ramón J.
+date pub  1953
+,title
+  Pequeño teatro
+author  Matute, Ana María
+date pub  1954
+,title
+  Las buenas intenciones
+author  Aub, Max
+date pub  1954
+,title
+  The Fellowship of the Ring
+  (The Lord of the Rings, #1)
+author  Tolkien, J.R.R.
+date pub  Jul 29, 1954
+,title
+  The Two Towers
+  (The Lord of the Rings, #2)
+author  Tolkien, J.R.R.
+date pub  Nov 11, 1954
+,title
+  Pedro Páramo
+author  Rulfo, Juan
+date pub  Mar 19, 1955
+,title
+  Lolita
+author  Nabokov, Vladimir
+date pub  Sep 1955
+,title
+  The Return of the King
+  (The Lord of the Rings, #3)
+author  Tolkien, J.R.R.
+date pub  Oct 20, 1955
+,title
+  The Lord of the Rings
+  (The Lord of the Rings, #1-3)
+author  Tolkien, J.R.R.
+date pub  Oct 20, 1955
+,title
+  El Barón Rampante
+author  Calvino, Italo
+date pub  1957
+,title
+  La tregua
+author  Benedetti, Mario
+date pub  1960
+,title
+  Las mocedades de Ulises
+author  Cunqueiro, Álvaro
+date pub  1960
+,title
+  To Kill a Mockingbird
+author  Lee, Harper
+date pub  Jul 11, 1960
+,title
+  Asterix the Gaul
+  (Asterix, #1)
+author  Goscinny, René
+date pub  Jul 14, 1960
+,title
+  El astillero
+author  Onetti, Juan Carlos
+date pub  1961
+,title
+  Solaris
+author  Lem, Stanisław
+date pub  1961
+,title
+  El coronel no tiene quien le escriba
+author  García Márquez, Gabriel
+date pub  1961
+,title
+  El siglo de las luces
+author  Carpentier, Alejo
+date pub  1962
+,title
+  Labyrinths: Selected Stories & Other Writings
+author  Borges, Jorge Luis
+date pub  1962
+,title
+  Tiempo de silencio
+author  Martín-Santos, Luis
+date pub  1962
+,title
+  Memorias de un amante sarnoso
+author  Marx, Groucho
+date pub  Nov 30, 1962
+,title
+  Rayuela
+author  Cortázar, Julio
+date pub  1963
+,title
+  Fahrenheit 451
+author  Bradbury, Ray
+date pub  May 1963
+,title
+  Cantar de ciegos
+author  Fuentes, Carlos
+date pub  1964
+,title
+  Dune
+  (Dune, #1)
+author  Herbert, Frank
+date pub  Jun 01, 1965
+,title
+  Cinco horas con Mario
+author  Delibes, Miguel
+date pub  1966
+,title
+  Cien años de soledad
+author  García Márquez, Gabriel
+date pub  1967
+,title
+  A Wizard of Earthsea
+author  Le Guin, Ursula K.
+date pub  1968
+,title
+  La tesis de Nancy
+author  Sender, Ramón J.
+date pub  1969
+,title
+  La oscura historia de la prima Montse
+author  Marsé, Juan
+date pub  1970
+,title
+  The Tombs of Atuan
+  (Earthsea Cycle, #2)
+author  Le Guin, Ursula K.
+date pub  1970
+,title
+  La torre vigía
+author  Matute, Ana María
+date pub  1971
+,title
+  Un paseo aleatorio por Wall Street
+author  Malkiel, Burton G.
+date pub  Apr 01, 1973
+,title
+  Pantaleón y las visitadoras
+author  Vargas Llosa, Mario
+date pub  May 1973
+,title
+  Young Frankenstein: A Novel
+author  Pearlman, Gilbert
+date pub  Nov 12, 1974
+,title
+  El libro de arena
+author  Borges, Jorge Luis
+date pub  Mar 1975
+,title
+  Wilt
+  (Wilt, #1)
+author  Sharpe, Tom
+date pub  1976
+,title
+  The Dark Side of the Sun
+author  Pratchett, Terry
+date pub  1976
+,title
+  El beso de la mujer araña
+author  Puig, Manuel
+date pub  1976
+,title
+  Lectura insólita de «El capital»
+author  Guerra Garrido, Raúl
+date pub  1977
+,title
+  The Shining
+  (The Shining, #1)
+author  King, Stephen
+  *
+date pub  Jan 28, 1977
+,title
+  The Silmarillion
+author  Tolkien, J.R.R.
+date pub  Sep 15, 1977
+,title
+  Toda Mafalda
+author  Quino
+date pub  1978
+,title
+  El misterio de la cripta embrujada
+author  Mendoza, Eduardo
+date pub  1978
+,title
+  Arabian Nights & Days
+author  Mahfouz, Naguib
+date pub  1979
+,title
+  Los renglones torcidos de Dios
+author  Luca de Tena, Torcuato
+date pub  1979
+,title
+  The Long Walk
+author  Bachman, Richard
+date pub  Jul 1979
+,title
+  The Neverending Story
+author  Ende, Michael
+date pub  Sep 01, 1979
+,title
+  The Hitchhiker’s Guide to the Galaxy
+  (The Hitchhiker's Guide to the Galaxy, #1)
+author  Adams, Douglas
+date pub  Oct 12, 1979
+,title
+  Súper López: el Supergrupo
+author  Jan
+date pub  Jan 28, 1980
+,title
+  A Confederacy of Dunces
+author  Toole, John Kennedy
+date pub  May 01, 1980
+,title
+  The Clan of the Cave Bear
+  (Earth's Children, #1)
+author  Auel, Jean M.
+date pub  May 04, 1980
+,title
+  The Name of the Rose
+author  Eco, Umberto
+date pub  Sep 1980
+,title
+  Crónica de una muerte anunciada
+author  García Márquez, Gabriel
+date pub  1981
+,title
+  Nausicaä of the Valley of the Wind, Vol. 1
+author  Miyazaki, Hayao
+date pub  1982
+,title
+  El pirata Garrapata
+  (El pirata Garrapata, #1)
+author  Muñoz Martín, Juan
+date pub  1982
+,title
+  The Red-Headed League
+author  Eastman, David
+date pub  1982
+,title
+  The Secret Diary of Adrian Mole, Aged 13¾
+  (Adrian Mole, #1)
+author  Townsend, Sue
+date pub  1982
+,title
+  El laberinto de las aceitunas
+author  Mendoza, Eduardo
+date pub  1982
+,title
+  La casa de los espíritus
+author  Allende, Isabel
+  *
+date pub  1982
+,title
+  The Cult of the Sacred Fire
+  (The Mercenary, #1)
+author  Segrelles, Vicente
+date pub  1982
+,title
+  The Running Man
+author  Bachman, Richard
+date pub  May 1982
+,title
+  La vida, el universo y todo lo demás
+  (Guía del autoestopista galáctico, #3)
+author  Adams, Douglas
+date pub  Aug 1982
+,title
+  Tiempo Nublado
+  (Literatura Contemporánea # 2)
+author  Paz, Octavio
+date pub  1983
+,title
+  La torre herida por el rayo
+author  Arrabal, Fernando
+date pub  Jan 01, 1983
+,title
+  Súper López: la caja de Pandora
+author  Jan
+date pub  1983
+,title
+  The Color of Magic
+  (Discworld, #1; Rincewind, #1)
+author  Pratchett, Terry
+date pub  Dec 01, 1983
+,title
+  Historia de Mayta
+author  Vargas Llosa, Mario
+date pub  1984
+,title
+  Akira, Vol. 1
+author  Otomo, Katsuhiro
+date pub  Sep 21, 1984
+,title
+  El cartero de Neruda
+author  Skármeta, Antonio
+date pub  1985
+,title
+  El viaje a ninguna parte
+author  Fernán Gómez, Fernando
+date pub  1985
+,title
+  Perfume: The Story of a Murderer
+author  Süskind, Patrick
+date pub  Feb 26, 1985
+,title
+  El amor en los tiempos del cólera
+author  García Márquez, Gabriel
+date pub  Nov 1985
+,title
+  La ciudad de los prodigios
+author  Mendoza, Eduardo
+date pub  1986
+,title
+  The Light Fantastic
+  (Discworld, #2; Rincewind, #2)
+author  Pratchett, Terry
+date pub  May 26, 1986
+,title
+  Maus I: A Survivor's Tale: My Father Bleeds History
+  (Maus, #1)
+author  Spiegelman, Art
+date pub  Aug 12, 1986
+,title
+  Historia de un idiota contada por él mismo o El contenido de la felicidad
+author  de Azúa, Félix
+date pub  Sep 01, 1986
+,title
+  Equal Rites
+  (Discworld, #3; Witches, #1)
+author  Pratchett, Terry
+date pub  Jan 15, 1987
+,title
+  Usagi Yojimbo, Vol. 1: The Ronin
+  (Usagi Yojimbo, #1)
+author  Sakai, Stan
+date pub  Apr 1987
+,title
+  Watchmen
+author  Moore, Alan
+  *
+date pub  Nov 1987
+,title
+  Mort
+  (Discworld, #4; Death, #1)
+author  Pratchett, Terry
+date pub  Nov 12, 1987
+,title
+  Cabal
+author  Barker, Clive
+  *
+date pub  1988
+,title
+  El maestro de esgrima
+author  Pérez-Reverte, Arturo
+date pub  1988
+,title
+  The Alchemist
+author  Coelho, Paulo
+  *
+date pub  1988
+,title
+  Sourcery
+  (Discworld, #5; Rincewind, #3)
+author  Pratchett, Terry
+date pub  May 26, 1988
+,title
+  A Brief History of Time
+author  Hawking, Stephen W.
+date pub  Sep 1988
+,title
+  Matilda
+author  Dahl, Roald
+date pub  Sep 28, 1988
+,title
+  Wyrd Sisters
+  (Discworld, #6; Witches, #2)
+author  Pratchett, Terry
+date pub  Nov 10, 1988
+,title
+  Pyramids
+  (Discworld, #7)
+author  Pratchett, Terry
+date pub  1989
+,title
+  Como agua para chocolate
+author  Esquivel, Laura
+date pub  1989
+,title
+  Truckers
+  (Bromeliad Trilogy #1)
+author  Pratchett, Terry
+date pub  1989
+,title
+  El ponche mágico
+author  Ende, Michael
+date pub  1989
+,title
+  Hyperion
+  (Hyperion Cantos, #1)
+author  Simmons, Dan
+date pub  May 26, 1989
+,title
+  Guards! Guards!
+  (Discworld, #8; City Watch, #1)
+author  Pratchett, Terry
+date pub  Aug 1989
+,title
+  La cazadora de Indiana Jones
+author  Balzola, Asun
+date pub  Sep 01, 1989
+,title
+  The Pillars of the Earth
+  (Kingsbridge, #1)
+author  Follett, Ken
+  *
+date pub  Oct 1989
+,title
+  Eric
+  (Discworld, #9; Rincewind, #4)
+author  Pratchett, Terry
+date pub  1990
+,title
+  Last Chance to See
+author  Adams, Douglas
+date pub  1990
+,title
+  Moving Pictures
+  (Discworld, #10; Industrial Revolution, #1)
+author  Pratchett, Terry
+date pub  1990
+,title
+  Sin noticias de Gurb
+author  Mendoza, Eduardo
+date pub  1990
+,title
+  V for Vendetta
+author  Moore, Alan
+  *
+date pub  Jan 14, 1990
+,title
+  El ojo del mundo
+  (La rueda del tiempo, #1)
+author  Jordan, Robert
+date pub  Jan 15, 1990
+,title
+  Good Omens: The Nice and Accurate Prophecies of Agnes Nutter, Witch
+author  Pratchett, Terry
+date pub  May 10, 1990
+,title
+  Jurassic Park
+  (Parque Jurásico, #1)
+author  Crichton, Michael
+date pub  Nov 20, 1990
+,title
+  Los hijos del Grial
+  (Grail Cycle, #1)
+author  Berling, Peter
+date pub  1991
+,title
+  Witches Abroad
+  (Discworld, #12; Witches, #3)
+author  Pratchett, Terry
+date pub  1991
+,title
+  The Third Chimpanzee: The Evolution and Future of the Human Animal
+author  Diamond, Jared
+date pub  1991
+,title
+  Reaper Man
+  (Discworld, #11; Death, #2)
+author  Pratchett, Terry
+date pub  1991
+,title
+  The Gospel According to Jesus Christ
+author  Saramago, José
+date pub  1991
+,title
+  Sin City Volume 1: The Hard Goodbye
+author  Miller, Frank
+date pub  1991
+,title
+  Sophie’s World
+author  Gaarder, Jostein
+date pub  1991
+,title
+  Leyenda del César Visionario
+author  Umbral, Francisco
+date pub  Feb 1991
+,title
+  Bone, Vol. 1: Out from Boneville
+  (Bone, #1)
+author  Smith, Jeff
+date pub  Jul 03, 1991
+,title
+  Lords and Ladies
+  (Discworld, #14; Witches, #4)
+author  Pratchett, Terry
+date pub  1992
+,title
+  Small Gods
+  (Discworld, #13)
+author  Pratchett, Terry
+date pub  1992
+,title
+  The Complete Maus
+author  Spiegelman, Art
+date pub  1992
+,title
+  La reina y yo
+author  Townsend, Sue
+date pub  1992
+,title
+  Súper López: aventuras de Súper López
+author  Jan
+date pub  Nov 01, 1992
+,title
+  Das Blut der Könige
+  (Grail Cycle, #2)
+author  Berling, Peter
+date pub  1993
+,title
+  El club Dumas
+author  Pérez-Reverte, Arturo
+date pub  1993
+,title
+  Men at Arms
+  (Discworld, #15; City Watch, #2)
+author  Pratchett, Terry
+date pub  1993
+,title
+  Lituma en los Andes
+author  Vargas Llosa, Mario
+date pub  1993
+,title
+  The Last Wish
+  (The Witcher, #0.5)
+author  Sapkowski, Andrzej
+date pub  Jan 31, 1993
+,title
+  SEÑOR DE LOS CHUPETES, EL
+author  Fernández, Juan López
+date pub  Mar 01, 1993
+,title
+  Bone, Vol. 2: The Great Cow Race
+  (Bone, #2)
+author  Smith, Jeff
+date pub  Dec 1993
+,title
+  Sostiene Pereira
+author  Tabucchi, Antonio
+date pub  Jan 1994
+,title
+  Soul Music
+  (Discworld, #16; Death, #3)
+author  Pratchett, Terry
+date pub  1994
+,title
+  Interesting Times
+  (Discworld, #17; Rincewind, #5)
+author  Pratchett, Terry
+date pub  1994
+,title
+  Bone, Vol. 3: Eyes of the Storm
+  (Bone, #3)
+author  Smith, Jeff
+date pub  Aug 1994
+,title
+  The Firm
+  (Penguin Readers, Level 5)
+author  Waterfield, Robin
+date pub  1995
+,title
+  La nada cotidiana
+author  Valdés, Zoé
+date pub  1995
+,title
+  Die Krone der Welt
+  (Grail Cycle, #3)
+author  Berling, Peter
+date pub  1995
+,title
+  La información
+author  Amis, Martin
+date pub  1995
+,title
+  Maskerade
+  (Discworld, #18; Witches, #5)
+author  Pratchett, Terry
+date pub  1995
+,title
+  Witness for the Prosecution and Selected Plays
+author  Christie, Agatha
+date pub  1995
+,title
+  The Lost World
+  (Jurassic Park, #2)
+author  Crichton, Michael
+date pub  Sep 20, 1995
+,title
+  Estrella distante
+author  Bolaño, Roberto
+date pub  1996
+,title
+  Feet of Clay
+  (Discworld, #19; City Watch, #3)
+author  Pratchett, Terry
+date pub  1996
+,title
+  El capitán Alatriste
+  (Las aventuras del capitán Alatriste, #1)
+author  Pérez-Reverte, Arturo
+date pub  Jan 02, 1996
+,title
+  The Ultimate Hitchhiker’s Guide to the Galaxy
+  (Hitchhiker's Guide to the Galaxy, #1-5)
+author  Adams, Douglas
+date pub  Jan 17, 1996
+,title
+  Una noche de perros
+author  Laurie, Hugh
+date pub  May 01, 1996
+,title
+  Bone, Vol. 4: The Dragonslayer
+  (Bone, #4)
+author  Smith, Jeff
+date pub  May 1996
+,title
+  Kingdom Come
+author  Waid, Mark
+date pub  Oct 1996
+,title
+  Jingo
+  (Discworld, #21; City Watch, #4)
+author  Pratchett, Terry
+date pub  1997
+,title
+  Guns, Germs, and Steel: The Fates of Human Societies
+author  Diamond, Jared
+date pub  1997
+,title
+  Bone, Vol. 6: Old Man's Cave
+  (Bone, #6)
+author  Smith, Jeff
+date pub  Jan 01, 1997
+,title
+  El dardo en la palabra
+author  Lázaro Carreter, Fernando
+date pub  1997
+,title
+  Rich Dad, Poor Dad (financial education version)
+author  Kiyosaki, Robert T.
+date pub  Apr 08, 1997
+,title
+  Harry Potter and the Sorcerer's Stone
+  (Harry Potter, #1)
+author  Rowling, J.K.
+date pub  Jun 26, 1997
+,title
+  Beatriz y los cuerpos celestes
+author  Etxebarria, Lucía
+date pub  1998
+,title
+  The Last Continent
+  (Discworld, #22; Rincewind, #6)
+author  Pratchett, Terry
+date pub  1998
+,title
+  The No. 1 Ladies' Detective Agency
+  (No. 1 Ladies' Detective Agency, #1)
+author  McCall Smith, Alexander
+  *
+date pub  1998
+,title
+  Who Moved My Cheese?
+author  Johnson, Spencer
+date pub  1998
+,title
+  Bone, Vol. 5: Rock Jaw Master of the Eastern Border
+  (Bone, #5)
+author  Smith, Jeff
+date pub  Jun 1998
+,title
+  Harry Potter and the Chamber of Secrets
+  (Harry Potter, #2)
+author  Rowling, J.K.
+date pub  Jul 02, 1998
+,title
+  Collected Fictions
+author  Borges, Jorge Luis
+date pub  Sep 01, 1998
+,title
+  The Fifth Elephant
+  (Discworld, #24; City Watch, #5)
+author  Pratchett, Terry
+date pub  1999
+,title
+  Harry Potter and the Prisoner of Azkaban
+  (Harry Potter, #3)
+author  Rowling, J.K.
+date pub  Jul 08, 1999
+,title
+  Vagabond, Vol. 1
+author  Inoue, Takehiko
+date pub  Jul 22, 1999
+,title
+  300
+author  Miller, Frank
+date pub  Dec 28, 1999
+,title
+  Chhht !
+author  Jason
+date pub  2000
+,title
+  Harry Potter and the Goblet of Fire
+  (Harry Potter, #4)
+author  Rowling, J.K.
+date pub  Jul 08, 2000
+,title
+  The Truth: Stage Adaptation
+author  Briggs, Stephen
+date pub  Nov 2000
+,title
+  Los viajes en el tiempo y el universo de Einstein
+author  Gott III, J. Richard
+date pub  Jan 01, 2001
+,title
+  El corazón del tártaro
+author  Montero, Rosa
+date pub  2001
+,title
+  Ventajas de viajar en tren
+author  Orejudo, Antonio
+date pub  Jan 01, 2001
+,title
+  Bone, Vol. 7: Ghost Circles
+  (Bone, #7)
+author  Smith, Jeff
+date pub  2001
+,title
+  Lo mejor que le puede pasar a un cruasán
+author  Tusset, Pablo
+date pub  Mar 01, 2001
+,title
+  Thief of Time
+  (Discworld, #26; Death, #5)
+author  Pratchett, Terry
+date pub  May 01, 2001
+,title
+  El Hobbit
+author  Tolkien, J.R.R.
+date pub  May 29, 2001
+,title
+  American Gods
+author  Gaiman, Neil
+  *
+date pub  Jun 19, 2001
+,title
+  The Last Hero
+  (Discworld, #27; Rincewind, #7)
+author  Pratchett, Terry
+date pub  Oct 2001
+,title
+  Bone, Vol. 8: Treasure Hunters
+  (Bone, #8)
+author  Smith, Jeff
+date pub  2002
+,title
+  Lullaby
+author  Palahniuk, Chuck
+  *
+date pub  2002
+,title
+  El último trayecto de Horacio Dos
+author  Mendoza, Eduardo
+date pub  Sep 2002
+,title
+  La loca de la casa
+author  Montero, Rosa
+date pub  2003
+,title
+  Superman: Red Son
+author  Millar, Mark
+  *
+date pub  2003
+,title
+  A Short History of Nearly Everything
+author  Bryson, Bill
+date pub  2003
+,title
+  Y: The Last Man, Vol. 1: Unmanned
+author  Vaughan, Brian K.
+  *
+date pub  Jan 02, 2003
+,title
+  The Da Vinci Code
+  (Robert Langdon, #2)
+author  Brown, Dan
+  *
+date pub  Mar 18, 2003
+,title
+  The Wee Free Men
+  (Discworld, #30; Tiffany Aching, #1)
+author  Pratchett, Terry
+date pub  Apr 29, 2003
+,title
+  Pyongyang: A Journey in North Korea
+author  Delisle, Guy
+date pub  May 01, 2003
+,title
+  Harry Potter and the Order of the Phoenix
+  (Harry Potter, #5)
+author  Rowling, J.K.
+date pub  Jun 21, 2003
+,title
+  The Curious Incident of the Dog in the Night-Time
+author  Haddon, Mark
+date pub  Jul 31, 2003
+,title
+  The Five People You Meet in Heaven
+author  Albom, Mitch
+  *
+date pub  Sep 23, 2003
+,title
+  Persepolis: The Story of a Childhood
+  (Persepolis, #1)
+author  Satrapi, Marjane
+date pub  Dec 01, 2003
+,title
+  Bone, Vol. 9: Crown of Horns
+  (Bone, #9)
+author  Smith, Jeff
+date pub  Jan 01, 2004
+,title
+  2666
+author  Bolaño, Roberto
+date pub  2004
+,title
+  Memoria de mis putas tristes
+author  García Márquez, Gabriel
+date pub  Oct 19, 2004
+,title
+  El economista camuflado. La economía de las pequeñas cosas
+author  Harford, Tim
+  *
+date pub  2005
+,title
+  Freakonomics: A Rogue Economist Explores the Hidden Side of Everything
+author  Levitt, Steven D.
+date pub  Apr 12, 2005
+,title
+  Elantris
+  (Elantris, #1)
+author  Sanderson, Brandon
+  *
+date pub  May 01, 2005
+,title
+  Harry Potter and the Half-Blood Prince
+  (Harry Potter, #6)
+author  Rowling, J.K.
+date pub  Jul 16, 2005
+,title
+  The Boy in the Striped Pajamas
+author  Boyne, John
+  *
+date pub  2006
+,title
+  Río abajo
+author  Rabaté, Pascal
+date pub  2006
+,title
+  El problema de los tres cuerpos
+  (Trilogía de los Tres Cuerpos, #1)
+author  Liu, Cixin
+  *
+date pub  May 01, 2006
+,title
+  Mistborn: The Final Empire
+  (Mistborn, #1)
+author  Sanderson, Brandon
+  *
+date pub  Jul 17, 2006
+,title
+  World War Z: An Oral History of the Zombie War
+author  Brooks, Max
+  *
+date pub  Sep 12, 2006
+,title
+  Laika
+author  Abadzis, Nick
+date pub  2007
+,title
+  Maldito karma
+author  Safier, David
+date pub  2007
+,title
+  The Complete Persepolis
+author  Satrapi, Marjane
+date pub  2007
+,title
+  Arrugas
+author  Roca, Paco
+date pub  Mar 2007
+,title
+  El nombre del viento
+  (Crónica del asesino de reyes, #1)
+author  Rothfuss, Patrick
+  *
+date pub  Mar 27, 2007
+,title
+  The Children of Húrin
+author  Tolkien, J.R.R.
+date pub  Apr 16, 2007
+,title
+  M Is for Magic
+author  Gaiman, Neil
+  *
+date pub  Jul 01, 2007
+,title
+  Harry Potter and the Deathly Hallows
+  (Harry Potter, #7)
+author  Rowling, J.K.
+date pub  Jul 21, 2007
+,title
+  Alcatraz Versus the Evil Librarians
+  (Alcatraz, #1)
+author  Sanderson, Brandon
+  *
+date pub  Oct 01, 2007
+,title
+  I Am America
+author  Colbert, Stephen
+date pub  Oct 09, 2007
+,title
+  Nación
+author  Pratchett, Terry
+date pub  2008
+,title
+  El asombroso viaje de Pomponio Flato
+author  Mendoza, Eduardo
+date pub  2008
+,title
+  Nocilla Experience
+author  Fernández Mallo, Agustín
+date pub  Mar 2008
+,title
+  Odd and the Frost Giants
+author  Gaiman, Neil
+  *
+date pub  Mar 03, 2008
+,title
+  El bosque oscuro
+  (Trilogía de los tres cuerpos, #2)
+author  Liu, Cixin
+  *
+date pub  May 2008
+,title
+  Snuff
+author  Palahniuk, Chuck
+  *
+date pub  May 20, 2008
+,title
+  The Graveyard Book
+author  Gaiman, Neil
+  *
+date pub  Sep 30, 2008
+,title
+  Alcatraz Versus the Scrivener's Bones
+  (Alcatraz vs. the Evil Librarians, #2)
+author  Sanderson, Brandon
+  *
+date pub  Nov 01, 2008
+,title
+  Los cuentos de Beedle el Bardo
+author  Rowling, J.K.
+date pub  Dec 04, 2008
+,title
+  The Evolution of Calpurnia Tate
+  (Calpurnia Tate, #1)
+author  Kelly, Jacqueline
+  *
+date pub  2009
+,title
+  El arte de volar
+author  Altarriba, Antonio
+date pub  2009
+,title
+  El informe San Marcos
+author  Bocos, Fermín
+date pub  2009
+,title
+  El aliento de los dioses
+author  Sanderson, Brandon
+  *
+date pub  Jun 09, 2009
+,title
+  Bone: Quest for the Spark, Vol. 1
+author  Sniegoski, Tom
+date pub  Jul 12, 2009
+,title
+  Los caballeros de Cristalia
+  (Alcatraz contra los Bibliotecarios malvados, #3)
+author  Sanderson, Brandon
+  *
+date pub  Oct 2009
+,title
+  Unseen Academicals
+  (Discworld, #37; Rincewind, #8)
+author  Pratchett, Terry
+date pub  Oct 06, 2009
+,title
+  Castillo de arena
+author  Peeters, Frederik
+date pub  2010
+,title
+  Omnivisibilis
+author  Trondheim, Lewis
+date pub  Aug 2010
+,title
+  El camino de los reyes
+  (El archivo de las tormentas, #1)
+author  Sanderson, Brandon
+  *
+date pub  Aug 31, 2010
+,title
+  Mouse Guard: Legends of the Guard, Vol. 1
+author  Petersen, David
+date pub  Oct 20, 2010
+,title
+  Death's End
+  (Remembrance of Earth’s Past, #3)
+author  Liu, Cixin
+  *
+date pub  Nov 2010
+,title
+  Las lentes fragmentadas
+  (Alcatraz, #4)
+author  Sanderson, Brandon
+  *
+date pub  Dec 01, 2010
+,title
+  Polina
+author  Vivès, Bastien
+date pub  2011
+,title
+  Homo Erectus: El manual para hombres que no deben leer las mujeres {aunque allá ellas}
+author  Eslava Galán, Juan
+date pub  Jan 01, 2011
+,title
+  El Héroe: Libro 1
+  (El Héroe, #1)
+author  Rubín, David
+date pub  Feb 21, 2011
+,title
+  Lágrimas en la lluvia
+author  Montero, Rosa
+date pub  Mar 11, 2011
+,title
+  Pagando por ello
+author  Brown, Chester
+date pub  May 10, 2011
+,title
+  Flashpoint
+author  Johns, Geoff
+date pub  Aug 31, 2011
+,title
+  Memorias de un hombre en pijama
+author  Roca, Paco
+date pub  Sep 09, 2011
+,title
+  The Martian
+author  Weir, Andy
+  *
+date pub  Sep 27, 2011
+,title
+  The Alloy of Law
+  (Mistborn, #4)
+author  Sanderson, Brandon
+  *
+date pub  Nov 08, 2011
+,title
+  Aventuras de un oficinista japonés
+author  Domingo, José
+  *
+date pub  Dec 19, 2011
+,title
+  Cenizas
+author  Ortiz, Álvaro
+date pub  Jan 01, 2012
+,title
+  El enredo de la bolsa y la vida
+author  Mendoza, Eduardo
+date pub  Apr 10, 2012
+,title
+  The Walking Dead, Vol. 16: A Larger World
+author  Kirkman, Robert
+date pub  Jun 06, 2012
+,title
+  La Tierra Larga
+  (La tierra larga, #1)
+author  Pratchett, Terry
+date pub  Jun 21, 2012
+,title
+  El Héroe: Libro 2
+  (El Héroe, #2)
+author  Rubín, David
+date pub  Dec 01, 2012
+,title
+  ¿Quién le zurcía los calcetines al rey de Prusia mientras estaba en la guerra?
+author  Zidrou
+date pub  Jan 01, 2013
+,title
+  Mouse Guard: The Black Axe
+  (Mouse Guard, #0.5)
+author  Petersen, David
+date pub  Jun 21, 2013
+,title
+  Degenerado
+author  Cruchaudet, Chloé
+date pub  Sep 18, 2013
+,title
+  Los surcos del azar
+author  Roca, Paco
+date pub  Nov 27, 2013
+,title
+  In Vitro
+author  Roy, William
+date pub  2014
+,title
+  Palabras radiantes
+  (El archivo de las tormentas, #2)
+author  Sanderson, Brandon
+  *
+date pub  Mar 04, 2014
+,title
+  This One Summer
+author  Tamaki, Mariko
+date pub  May 06, 2014
+,title
+  Medio Rey by Joe Abercrombie
+  (2015-09-15)
+author  Abercrombie, Joe
+date pub  Jul 03, 2014
+,title
+  Seconds
+author  O'Malley, Bryan Lee
+date pub  Jul 15, 2014
+,title
+  Cuentos dulces que le leería a mi perro
+author  Rodríguez, Artur
+  *
+date pub  Aug 06, 2014
+,title
+  Las deliciosas historias de la taberna Kamogawa
+author  Kashiwai, Hisashi
+date pub  Aug 26, 2014
+,title
+  Shadows of Self
+  (Mistborn, #5)
+author  Sanderson, Brandon
+  *
+date pub  2015
+,title
+  Medio mundo
+  (El mar quebrado, #2)
+author  Abercrombie, Joe
+date pub  Feb 03, 2015
+,title
+  La balada del norte. Tomo 1
+author  Zapico, Alfonso
+date pub  Mar 2015
+,title
+  Thing Explainer: Complicated Stuff in Simple Words
+author  Munroe, Randall
+  *
+date pub  Nov 24, 2015
+,title
+  La casa
+author  Roca, Paco
+date pub  Dec 2015
+,title
+  The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life
+author  Manson, Mark
+  *
+date pub  2016
+,title
+  The Bands of Mourning
+  (Mistborn, #6)
+author  Sanderson, Brandon
+  *
+date pub  Jan 26, 2016
+,title
+  Nacidos de la bruma: Historia secreta
+  (Nacidos de la bruma, #3.5)
+author  Sanderson, Brandon
+  *
+date pub  Jan 26, 2016
+,title
+  Adulthood Is a Myth
+  (Sarah's Scribbles, #1)
+author  Andersen, Sarah
+  *
+date pub  Mar 08, 2016
+,title
+  El talento oscuro
+  (Alcatraz, #5)
+author  Sanderson, Brandon
+  *
+date pub  Sep 06, 2016
+,title
+  Danzante del filo
+  (El archivo de las tormentas, #2.5)
+author  Sanderson, Brandon
+  *
+date pub  Nov 20, 2016
+,title
+  Clavícula
+author  Sanz, Marta
+date pub  Mar 2017
+,title
+  Esos días que desaparecen
+author  Le Boucher, Timothé
+date pub  Sep 13, 2017
+,title
+  Juramentada
+  (El archivo de las tormentas, #3)
+author  Sanderson, Brandon
+  *
+date pub  Nov 14, 2017
+,title
+  El hombre de tiza
+author  Tudor, C.J.
+  *
+date pub  2018
+,title
+  El rey recibe
+author  Mendoza, Eduardo
+date pub  Sep 04, 2018
+,title
+  Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones
+author  Clear, James
+  *
+date pub  Oct 18, 2018
+,title
+  Candela
+author  del Val, Juan
+date pub  Mar 19, 2019
+,title
+  Mindfulness para asesinos
+author  Dusse, Karsten
+date pub  Jun 07, 2019
+,title
+  El instituto
+author  King, Stephen
+  *
+date pub  Sep 10, 2019
+,title
+  Frieren: Beyond Journey's End, Vol. 1
+author  Yamada, Kanehito
+date pub  Aug 18, 2020
+,title
+  Carl el mazmorrero
+  (Carl el mazmorrero, #1)
+author  Dinniman, Matt
+  *
+date pub  Sep 10, 2020
+,title
+  Inhumain
+author  Bajram, Denis
+date pub  Oct 02, 2020
+,title
+  La asistenta
+  (La asistenta, #1)
+author  McFadden, Freida
+  *
+date pub  Apr 26, 2022
+,title
+  The Lost Metal
+  (Mistborn, #7)
+author  Sanderson, Brandon
+  *
+date pub  Nov 15, 2022
+,title
+  Trenza del mar esmeralda
+author  Sanderson, Brandon
+  *
+date pub  Jan 10, 2023
+,title
+  La guía del mago frugal para sobrevivir en la Inglaterra del Medievo
+  (Novela secreta, #2)
+author  Sanderson, Brandon
+  *
+date pub  Apr 11, 2023
+,title
+  Yumi and the Nightmare Painter
+  (Hoid's Travails, #2)
+author  Sanderson, Brandon
+  *
+date pub  Jul 01, 2023
+,title
+  Absolute Superman (2024-) #1
+author  Aaron, Jason
+date pub  Nov 06, 2024
+,title
+  La muy catastrófica visita al zoo
+author  Dicker, Joël
+date pub  Jan 01, 2025
+
+
